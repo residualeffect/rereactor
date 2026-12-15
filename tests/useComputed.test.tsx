@@ -1,6 +1,6 @@
 import React from "react";
-import "@testing-library/jest-dom";
 import { act, cleanup, render, screen } from "@testing-library/react";
+import { expect, test } from "vitest";
 import { useComputed } from "../src/useComputed";
 import { Observable } from "@residualeffect/reactor";
 

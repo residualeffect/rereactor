@@ -1,0 +1,12 @@
+{
+	"extends": "./tsconfig.json",
+	"compilerOptions": {
+		"jsx": "react-jsxdev",
+		"noEmit": true,
+		"rootDir": "."
+	},
+	"include": [
+		"src/**/*.ts",
+		"tests/**/*.tsx"
+	]
+}
